@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "siteTitle": "Portfolio",
+    "pages": {
+      "home": {
+        "title": "Home",
+        "description": "Personal portfolio of a software engineering student at KBTU."
+      },
+      "education": {
+        "title": "Education",
+        "description": "Education background: KBTU and Nazarbayev Intellectual School, Almaty."
+      },
+      "learning": {
+        "title": "Learning",
+        "description": "Completed subjects and what each of them covered."
+      },
+      "activities": {
+        "title": "Activities",
+        "description": "Hobbies, extracurricular activities and achievements."
+      },
+      "projects": {
+        "title": "Projects",
+        "description": "Projects that demonstrate practical skills."
+      },
+      "plans": {
+        "title": "Plans",
+        "description": "Future plans and professional interests."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Professional contacts and privacy statement."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "The page you are looking for does not exist."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "learning": "Learning",
+    "activities": "Activities",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageLabel": "Language"
+  },
+  "footer": {
+    "text": "Personal portfolio. All information on this site is shared intentionally."
+  },
+  "home": {
+    "name": "[FULL NAME]",
+    "intro": "Second-year student at KBTU, building a path in software engineering.",
+    "photoAlt": "Portrait photo placeholder",
+    "quickLinksHeading": "Explore the site",
+    "quickLinksDescription": "Use the links below to learn more about my education, subjects, activities and plans."
+  },
+  "education": {
+    "title": "Education",
+    "intro": "Where I study now and where I studied before.",
+    "currentHeading": "Current studies",
+    "university": "KBTU (Kazakh-British Technical University)",
+    "majorLabel": "Major",
+    "major": "[MAJOR]",
+    "yearLabel": "Year",
+    "year": "Year 2",
+    "previousHeading": "Previous education",
+    "school": "Nazarbayev Intellectual School, Almaty",
+    "profileLabel": "Profile",
+    "profile": "[NIS_PROFILE, e.g. physics-math]"
+  },
+  "learning": {
+    "title": "Learning",
+    "intro": "Subjects I have completed, with a short description of each.",
+    "completedHeading": "Completed subjects",
+    "subjects": [
+      {
+        "name": "[SUBJECT_1]",
+        "description": "A short, accurate description of this subject will be added here."
+      },
+      {
+        "name": "[SUBJECT_2]",
+        "description": "A short, accurate description of this subject will be added here."
+      },
+      {
+        "name": "[SUBJECT_3]",
+        "description": "A short, accurate description of this subject will be added here."
+      }
+    ]
+  },
+  "activities": {
+    "title": "Activities",
+    "intro": "What I do outside of my studies.",
+    "hobbiesHeading": "Hobbies",
+    "hobbies": ["Reading manga", "Watching films and TV series"],
+    "extracurricularHeading": "Extracurricular activities",
+    "extracurricular": [
+      "Member of the school girls' [SPORT] team at Nazarbayev Intellectual School",
+      "Volunteering during my school years"
+    ],
+    "achievementsHeading": "Achievements",
+    "achievements": "[ACHIEVEMENT_OR_LEAVE_EMPTY]"
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Examples of work that demonstrate my skills.",
+    "itemsHeading": "Skill evidence",
+    "items": [
+      {
+        "name": "[PROJECT_1]",
+        "description": "A short, accurate description of this project will be added here."
+      },
+      {
+        "name": "[PROJECT_2]",
+        "description": "A short, accurate description of this project will be added here."
+      }
+    ]
+  },
+  "plans": {
+    "title": "Plans",
+    "intro": "What I am working towards.",
+    "pointsHeading": "Future plans",
+    "points": [
+      "Grow into a strong specialist in software engineering",
+      "Deepen my interest in backend development, especially with Django"
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Professional ways to reach me.",
+    "linksHeading": "Professional links",
+    "github": "GitHub",
+    "githubValue": "[GitHub profile link]",
+    "linkedin": "LinkedIn",
+    "linkedinValue": "[LinkedIn profile link]",
+    "email": "Email",
+    "emailValue": "[email address]",
+    "privacyHeading": "Privacy",
+    "privacy": "This website does not collect personal data, does not use tracking and does not store any information about visitors. The contact details published here are professional ones, shared intentionally."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to home"
+  }
+}

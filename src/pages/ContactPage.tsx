@@ -1,0 +1,42 @@
+import { Github, Linkedin, Mail, ShieldCheck } from 'lucide-react';
+import { useLanguage } from '@/i18n/LanguageContext';
+import { Card, Page, SectionHeading } from '@/components/Page';
+
+export function ContactPage() {
+  const { t } = useLanguage();
+
+  const links = [
+    { icon: Github, label: t.contact.github, value: t.contact.githubValue },
+    { icon: Linkedin, label: t.contact.linkedin, value: t.contact.linkedinValue },
+    { icon: Mail, label: t.contact.email, value: t.contact.emailValue },
+  ];
+
+  return (
+    <Page pageKey="contact" intro={t.contact.intro}>
+      <section className="mt-10">
+        <SectionHeading>{t.contact.linksHeading}</SectionHeading>
+        <div className="mt-4 grid gap-4 sm:grid-cols-3">
+          {links.map(({ icon: Icon, label, value }) => (
+            <Card key={label}>
+              <span className="inline-flex rounded-md bg-accent-50 p-2 text-accent-600">
+                <Icon className="h-5 w-5" />
+              </span>
+              <h3 className="mt-3 font-semibold text-neutral-900">{label}</h3>
+              <p className="mt-1 break-words text-sm text-neutral-600">{value}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <SectionHeading>{t.contact.privacyHeading}</SectionHeading>
+        <div className="mt-4 flex items-start gap-4 rounded-lg border border-neutral-200 bg-neutral-50 p-5">
+          <span className="mt-0.5 rounded-md bg-accent-50 p-2 text-accent-600">
+            <ShieldCheck className="h-5 w-5" />
+          </span>
+          <p className="text-sm leading-relaxed text-neutral-600">{t.contact.privacy}</p>
+        </div>
+      </section>
+    </Page>
+  );
+}
