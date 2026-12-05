@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { LanguageProvider, useLanguage } from '@/i18n/LanguageContext';
+import { LanguageProvider, useLanguage, type Dict } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { HomePage } from '@/pages/HomePage';
@@ -20,9 +21,13 @@ function ScrollToTop() {
   return null;
 }
 
-function PageTitle() {
+function PageMeta({ pageKey }: { pageKey: keyof Dict['meta']['pages'] }) {
+  useDocumentMeta(pageKey);
+  return null;
+}
+
+function Layout() {
   const { pathname } = useLocation();
-  const { t } = useLanguage();
 
   const pageKey = (() => {
     switch (pathname) {
@@ -45,22 +50,10 @@ function PageTitle() {
     }
   })() as 'home' | 'education' | 'learning' | 'activities' | 'projects' | 'plans' | 'contact' | 'notFound';
 
-  const meta = t.meta.pages[pageKey];
-
-  useEffect(() => {
-    document.title = `${meta.title} — ${t.meta.siteTitle}`;
-    const description = document.querySelector('meta[name="description"]');
-    if (description) description.setAttribute('content', meta.description);
-  }, [meta.title, meta.description, t.meta.siteTitle]);
-
-  return null;
-}
-
-function Layout() {
   return (
     <div className="flex min-h-screen flex-col bg-neutral-50">
       <ScrollToTop />
-      <PageTitle />
+      <PageMeta pageKey={pageKey} />
       <Header />
       <div className="flex flex-1 flex-col">
         <Routes>

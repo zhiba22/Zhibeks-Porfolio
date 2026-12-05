@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 
 export function NotFoundPage() {
   const { t } = useLanguage();
+  useDocumentMeta('notFound');
 
   return (
     <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 py-20 text-center">

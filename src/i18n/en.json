@@ -46,7 +46,10 @@
     "contact": "Contact",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "switchToKZ": "Switch to Kazakh",
+    "switchToRU": "Switch to Russian",
+    "switchToEN": "Switch to English"
   },
   "footer": {
     "text": "Personal portfolio. All information on this site is shared intentionally."

@@ -1,9 +1,11 @@
 import { Github, Linkedin, Mail, ShieldCheck } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, Page, SectionHeading } from '@/components/Page';
 
 export function ContactPage() {
   const { t } = useLanguage();
+  useDocumentMeta('contact');
 
   const links = [
     { icon: Github, label: t.contact.github, value: t.contact.githubValue },

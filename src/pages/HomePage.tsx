@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, SectionHeading } from '@/components/Page';
 
 const quickLinks = [
@@ -14,6 +15,7 @@ const quickLinks = [
 
 export function HomePage() {
   const { t } = useLanguage();
+  useDocumentMeta('home');
 
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
@@ -50,5 +52,4 @@ export function HomePage() {
         </div>
       </section>
     </main>
-  );
-}
+  );}

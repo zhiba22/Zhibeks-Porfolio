@@ -1,8 +1,10 @@
 import { useLanguage } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, Page, SectionHeading } from '@/components/Page';
 
 export function LearningPage() {
   const { t } = useLanguage();
+  useDocumentMeta('learning');
 
   return (
     <Page pageKey="learning" intro={t.learning.intro}>

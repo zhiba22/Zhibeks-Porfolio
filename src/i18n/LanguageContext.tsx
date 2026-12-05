@@ -48,9 +48,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState<Language>(detectInitialLanguage);
 
   useEffect(() => {
-    const dict = dictionaries[language];
     document.documentElement.lang = language;
-    document.title = dict.meta.siteTitle;
   }, [language]);
 
   const setLanguage = useCallback((lang: Language) => {

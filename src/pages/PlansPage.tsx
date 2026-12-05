@@ -1,9 +1,11 @@
 import { Check } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Page, SectionHeading } from '@/components/Page';
 
 export function PlansPage() {
   const { t } = useLanguage();
+  useDocumentMeta('plans');
 
   return (
     <Page pageKey="plans" intro={t.plans.intro}>

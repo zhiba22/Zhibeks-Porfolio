@@ -1,9 +1,11 @@
 import { GraduationCap, School } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Page, SectionHeading } from '@/components/Page';
 
 export function EducationPage() {
   const { t } = useLanguage();
+  useDocumentMeta('education');
 
   return (
     <Page pageKey="education" intro={t.education.intro}>
