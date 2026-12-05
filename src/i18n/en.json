@@ -1,34 +1,34 @@
 {
   "meta": {
-    "siteTitle": "Portfolio",
+    "siteTitle": "Zhibek Serikzhan — Portfolio",
     "pages": {
       "home": {
         "title": "Home",
-        "description": "Personal portfolio of a software engineering student at KBTU."
+        "description": "Zhibek Serikzhan — backend-minded software student at KBTU. Data models, APIs and Django."
       },
       "education": {
         "title": "Education",
-        "description": "Education background: KBTU and Nazarbayev Intellectual School, Almaty."
+        "description": "Education path: NIS Chemistry and Biology, Almaty, then KBTU — Computer Engineering and Software."
       },
       "learning": {
         "title": "Learning",
-        "description": "Completed subjects and what each of them covered."
+        "description": "Completed subjects: Java, SQL databases, Django and Angular, Flutter, Arduino."
       },
       "activities": {
         "title": "Activities",
-        "description": "Hobbies, extracurricular activities and achievements."
+        "description": "Basketball, volunteering, achievements, and the manga, films and series on my shelf."
       },
       "projects": {
         "title": "Projects",
-        "description": "Projects that demonstrate practical skills."
+        "description": "EduFinder course platform (Django backend) and an Arduino oil factory model."
       },
       "plans": {
         "title": "Plans",
-        "description": "Future plans and professional interests."
+        "description": "Backend with Django, then an internship, frontend, and full-stack."
       },
       "contact": {
         "title": "Contact",
-        "description": "Professional contacts and privacy statement."
+        "description": "Email and GitHub of Zhibek Serikzhan, plus the site's privacy statement."
       },
       "notFound": {
         "title": "Page not found",
@@ -51,29 +51,35 @@
     "switchToRU": "Switch to Russian",
     "switchToEN": "Switch to English"
   },
-  "footer": {
-    "text": "Personal portfolio. All information on this site is shared intentionally."
-  },
   "home": {
-    "name": "Serikzhan Zhibek",
-    "intro": "Second-year student at KBTU, building a path in software engineering.",
-    "photoAlt": "Portrait photo placeholder",
-    "quickLinksHeading": "Explore the site",
-    "quickLinksDescription": "Use the links below to learn more about my education, subjects, activities and plans."
+    "name": "Zhibek Serikzhan",
+    "tagline": "Backend-minded software student · KBTU",
+    "intro": "Hi, I'm Zhibek — a third-year Computer Engineering and Software student at KBTU. I enjoy building the logic that lives behind the screen: data models, APIs, and the systems that make an interface actually work. Right now I'm growing as a backend developer with Django and looking for my first internship.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch",
+    "photoAlt": "Portrait photo placeholder"
   },
   "education": {
     "title": "Education",
-    "intro": "Where I study now and where I studied before.",
-    "currentHeading": "Current studies",
-    "university": "KBTU (Kazakh-British Technical University)",
-    "majorLabel": "Major",
-    "major": "Computer Systems and Software",
-    "yearLabel": "Year",
-    "year": "Year 3",
-    "previousHeading": "Previous education",
-    "school": "Nazarbayev Intellectual School, Almaty",
-    "profileLabel": "Profile",
-    "profile": "[NIS_PROFILE, e.g. physics-math]"
+    "intro": "My education path, from school to university and the next step.",
+    "timelineHeading": "Timeline",
+    "items": [
+      {
+        "school": "Nazarbayev Intellectual School of Chemistry and Biology, Almaty",
+        "period": "2018–2024",
+        "description": "Chemistry and biology track. Outside the classroom, school meant the basketball court and volunteering — the places where I learned discipline, teamwork and how to keep going after a lost game."
+      },
+      {
+        "school": "Kazakh-British Technical University (KBTU)",
+        "period": "2024–2028 (expected)",
+        "description": "Major: Computer Engineering and Software, 3rd year. I study software from the hardware up — from Arduino circuits and SQL databases to Django APIs and Angular interfaces."
+      },
+      {
+        "school": "Next: backend internship",
+        "period": "planned",
+        "description": "Apply what I've learned in a real team and grow into a strong backend engineer."
+      }
+    ]
   },
   "learning": {
     "title": "Learning",
@@ -81,68 +87,90 @@
     "completedHeading": "Completed subjects",
     "subjects": [
       {
-        "name": "[SUBJECT_1]",
-        "description": "A short, accurate description of this subject will be added here."
+        "name": "Object-Oriented Programming (Java)",
+        "description": "Classes, inheritance, polymorphism and interfaces; designing programs as systems of interacting objects."
       },
       {
-        "name": "[SUBJECT_2]",
-        "description": "A short, accurate description of this subject will be added here."
+        "name": "Databases (SQL)",
+        "description": "Relational data modelling, normalization, and writing SQL queries with joins and aggregations."
       },
       {
-        "name": "[SUBJECT_3]",
-        "description": "A short, accurate description of this subject will be added here."
+        "name": "Web Development (Django + Angular)",
+        "description": "Building REST APIs with Django and single-page frontends with Angular; applied in the team project EduFinder."
+      },
+      {
+        "name": "Mobile Development (Flutter / Dart)",
+        "description": "Cross-platform mobile apps: widgets, layouts, navigation and state management."
+      },
+      {
+        "name": "Microcontrollers (Arduino)",
+        "description": "Programming hardware: sensors, circuits and controlling physical devices with code."
       }
     ]
   },
   "activities": {
     "title": "Activities",
     "intro": "What I do outside of my studies.",
-    "hobbiesHeading": "Hobbies",
-    "hobbies": ["Reading manga", "Watching films and TV series"],
-    "extracurricularHeading": "Extracurricular activities",
-    "extracurricular": [
-      "Member of the school girls' Basketball team at Nazarbayev Intellectual School",
-      "Volunteering during my school years"
-    ],
     "achievementsHeading": "Achievements",
-    "achievements": "[ACHIEVEMENT_OR_LEAVE_EMPTY]"
+    "achievements": [
+      "3rd place — COASH basketball tournament (NIS girls' team)",
+      "3rd place — inter-NIS basketball championship, 2023"
+    ],
+    "basketballHeading": "Basketball",
+    "basketball": "Played for my school's girls' basketball team. Sport taught me what I now bring to engineering: practise consistently, trust your team, and review every loss.",
+    "volunteeringHeading": "Volunteering",
+    "volunteering": "Volunteered at chess tournaments, charity events and the Almaty Marathon — helping with organisation, guiding participants and keeping things running on event day.",
+    "shelfHeading": "My shelf",
+    "shelfIntro": "When I'm not coding, I'm reading manga or watching films and series that bend reality a little."
   },
   "projects": {
     "title": "Projects",
     "intro": "Examples of work that demonstrate my skills.",
-    "itemsHeading": "Skill evidence",
+    "itemsHeading": "Projects",
     "items": [
       {
-        "name": "[PROJECT_1]",
-        "description": "A short, accurate description of this project will be added here."
+        "name": "EduFinder — course discovery platform",
+        "stack": "Django, Angular · team project (3 students)",
+        "description": "A web platform that gathers courses from different providers in one place. Learners of any age can search and pick the course that fits them, and companies can publish their own courses. My role: backend — the Django side of the platform (server logic and data).",
+        "linkLabel": "View on GitHub",
+        "link": "https://github.com/hiwoku/web-dev.project"
       },
       {
-        "name": "[PROJECT_2]",
-        "description": "A short, accurate description of this project will be added here."
+        "name": "Oil factory model",
+        "stack": "Arduino",
+        "description": "A physical scale model of an oil factory brought to life with Arduino — sensors and actuators simulate parts of the production process.",
+        "linkLabel": "No public link"
       }
     ]
   },
   "plans": {
     "title": "Plans",
     "intro": "What I am working towards.",
-    "pointsHeading": "Future plans",
+    "pointsHeading": "My path",
     "points": [
-      "Grow into a strong specialist in software engineering",
-      "Deepen my interest in backend development, especially with Django"
+      "My path is clear: go deep into backend first. Next I want to land an internship where I can work on real services with real users. Later I plan to strengthen my frontend skills and grow into a full-stack developer who understands a product end to end."
+    ],
+    "stepsHeading": "Steps",
+    "steps": [
+      "Backend (Django)",
+      "Internship",
+      "Frontend",
+      "Full-stack"
     ]
   },
   "contact": {
     "title": "Contact",
-    "intro": "Professional ways to reach me.",
+    "intro": "Open to internship offers, project ideas, or just a chat about backend development.",
     "linksHeading": "Professional links",
     "github": "GitHub",
     "githubValue": "https://github.com/zhiba22",
-    "linkedin": "LinkedIn",
-    "linkedinValue": "[LinkedIn profile link]",
     "email": "Email",
-    "emailValue": "zh_serikzhan@kbtu.kz",
+    "emailValue": "zibekserikzan@gmail.com",
     "privacyHeading": "Privacy",
-    "privacy": "This website does not collect personal data, does not use tracking and does not store any information about visitors. The contact details published here are professional ones, shared intentionally."
+    "privacy": "This site contains only information I chose to make public. It uses no cookies, analytics or trackers; your language and theme choice is saved only in your own browser. The contact form opens your email app — nothing is sent to or stored on this server."
+  },
+  "footer": {
+    "text": "Personal portfolio of Zhibek Serikzhan. All information on this site is shared intentionally."
   },
   "notFound": {
     "title": "Page not found",

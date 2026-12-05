@@ -1,4 +1,3 @@
-import { Check } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Page, SectionHeading } from '@/components/Page';
@@ -11,16 +10,37 @@ export function PlansPage() {
     <Page pageKey="plans" intro={t.plans.intro}>
       <section className="mt-10">
         <SectionHeading>{t.plans.pointsHeading}</SectionHeading>
-        <ul className="mt-4 space-y-3">
+        <div className="mt-4 space-y-3">
           {t.plans.points.map((point) => (
-            <li key={point} className="flex items-start gap-3 text-neutral-700">
-              <span className="mt-0.5 rounded-full bg-accent-50 p-1 text-accent-600">
-                <Check className="h-3.5 w-3.5" />
+            <p key={point} className="max-w-3xl leading-relaxed text-neutral-700">
+              {point}
+            </p>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <SectionHeading>{t.plans.stepsHeading}</SectionHeading>
+        <ol className="mt-4 flex flex-wrap items-center gap-2">
+          {t.plans.steps.map((step, index) => (
+            <li key={step} className="flex items-center gap-2">
+              <span
+                className={`rounded-full px-4 py-1.5 text-sm font-medium ${
+                  index === 0
+                    ? 'bg-accent-600 text-white'
+                    : 'border border-neutral-300 bg-white text-neutral-700'
+                }`}
+              >
+                {step}
               </span>
-              <span>{point}</span>
+              {index < t.plans.steps.length - 1 && (
+                <span aria-hidden="true" className="text-neutral-400">
+                  →
+                </span>
+              )}
             </li>
           ))}
-        </ul>
+        </ol>
       </section>
     </Page>
   );

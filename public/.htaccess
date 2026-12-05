@@ -1,0 +1,21 @@
+# Apache shared hosting — static portfolio
+# The site is a single-page app using hash routing: index.html serves every visit.
+
+# Force HTTPS
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
+
+# Default character set
+AddDefaultCharset UTF-8
+
+# Serve index.html for unknown paths (SPA fallback)
+<IfModule mod_rewrite.c>
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>

@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, ShieldCheck } from 'lucide-react';
+import { Github, Mail, ShieldCheck, ExternalLink } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, Page, SectionHeading } from '@/components/Page';
@@ -8,23 +8,40 @@ export function ContactPage() {
   useDocumentMeta('contact');
 
   const links = [
-    { icon: Github, label: t.contact.github, value: t.contact.githubValue },
-    { icon: Linkedin, label: t.contact.linkedin, value: t.contact.linkedinValue },
-    { icon: Mail, label: t.contact.email, value: t.contact.emailValue },
+    {
+      icon: Github,
+      label: t.contact.github,
+      href: t.contact.githubValue,
+      text: t.contact.githubValue.replace('https://', ''),
+    },
+    {
+      icon: Mail,
+      label: t.contact.email,
+      href: `mailto:${t.contact.emailValue}`,
+      text: t.contact.emailValue,
+    },
   ];
 
   return (
     <Page pageKey="contact" intro={t.contact.intro}>
       <section className="mt-10">
         <SectionHeading>{t.contact.linksHeading}</SectionHeading>
-        <div className="mt-4 grid gap-4 sm:grid-cols-3">
-          {links.map(({ icon: Icon, label, value }) => (
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {links.map(({ icon: Icon, label, href, text }) => (
             <Card key={label}>
               <span className="inline-flex rounded-md bg-accent-50 p-2 text-accent-600">
                 <Icon className="h-5 w-5" />
               </span>
               <h3 className="mt-3 font-semibold text-neutral-900">{label}</h3>
-              <p className="mt-1 break-words text-sm text-neutral-600">{value}</p>
+              <a
+                href={href}
+                target={href.startsWith('mailto:') ? undefined : '_blank'}
+                rel={href.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
+                className="mt-1 inline-flex items-center gap-1.5 break-words text-sm text-accent-600 hover:text-accent-700"
+              >
+                {text}
+                {!href.startsWith('mailto:') && <ExternalLink className="h-3.5 w-3.5" />}
+              </a>
             </Card>
           ))}
         </div>

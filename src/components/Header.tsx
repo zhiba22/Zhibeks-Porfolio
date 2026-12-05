@@ -28,7 +28,6 @@ export function Header() {
         <Link to="/" className="text-base font-semibold text-neutral-900">
           {t.home.name}
         </Link>
-
         <nav className="hidden md:block" aria-label={t.meta.siteTitle}>
           <ul className="flex items-center gap-1">
             {navItems.map(({ to, key }) => (

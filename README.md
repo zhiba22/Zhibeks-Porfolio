@@ -54,3 +54,19 @@ Because the site uses `HashRouter` and relative asset paths, no special server c
 - Text marked in square brackets (for example `[MAJOR]`, `[PROJECT_1]`) is a placeholder: real information should be filled in later. No facts, achievements, grades or links are invented.
 - No phone numbers, home addresses or ID numbers are used anywhere on the site.
 - No copyrighted images are used.
+
+## License & Credits
+
+This project's code is released under the [MIT License](LICENSE).
+
+Third-party software and assets used:
+
+| Item | Use | License |
+|---|---|---|
+| [React](https://react.dev/) | UI library | MIT |
+| [Vite](https://vite.dev/) | Build tool and dev server | MIT |
+| [Tailwind CSS](https://tailwindcss.com/) | Utility-first CSS framework | MIT |
+| [lucide-react](https://lucide.dev/) | Icons | ISC |
+| [Inter](https://fonts.google.com/specimen/Inter) (Google Font) | Typeface supporting Cyrillic and Kazakh glyphs | SIL Open Font License (OFL) |
+
+All site content (text, achievements, project descriptions) is the property of the site owner and is published intentionally.
