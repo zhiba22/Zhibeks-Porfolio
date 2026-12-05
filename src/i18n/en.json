@@ -167,7 +167,22 @@
     "email": "Email",
     "emailValue": "zibekserikzan@gmail.com",
     "privacyHeading": "Privacy",
-    "privacy": "This site contains only information I chose to make public. It uses no cookies, analytics or trackers; your language and theme choice is saved only in your own browser. The contact form opens your email app — nothing is sent to or stored on this server."
+    "privacy": "This site contains only information I chose to make public. It uses no cookies, analytics or trackers; your language and theme choice is saved only in your own browser. The contact form opens your email app — nothing is sent to or stored on this server.",
+    "form": {
+      "heading": "Send a message",
+      "name": "Your name",
+      "email": "Your email",
+      "message": "Message",
+      "send": "Send message",
+      "note": "Sending opens your email app with the message filled in — nothing is stored on this site.",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "emailRequired": "Please enter your email.",
+        "emailInvalid": "Please enter a valid email address.",
+        "messageRequired": "Please enter a message.",
+        "messageLength": "The message must be between 10 and 1000 characters."
+      }
+    }
   },
   "footer": {
     "text": "Personal portfolio of Zhibek Serikzhan. All information on this site is shared intentionally."

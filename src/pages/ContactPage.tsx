@@ -2,6 +2,7 @@ import { Github, Mail, ShieldCheck, ExternalLink } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, Page, SectionHeading } from '@/components/Page';
+import { ContactForm } from '@/components/ContactForm';
 
 export function ContactPage() {
   const { t } = useLanguage();
@@ -44,6 +45,13 @@ export function ContactPage() {
               </a>
             </Card>
           ))}
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <SectionHeading>{t.contact.form.heading}</SectionHeading>
+        <div className="mt-4 rounded-lg border border-neutral-200 bg-white p-6 shadow-sm">
+          <ContactForm />
         </div>
       </section>
 
