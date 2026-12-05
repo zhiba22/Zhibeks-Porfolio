@@ -55,7 +55,7 @@
     "text": "Personal portfolio. All information on this site is shared intentionally."
   },
   "home": {
-    "name": "[FULL NAME]",
+    "name": "Serikzhan Zhibek",
     "intro": "Second-year student at KBTU, building a path in software engineering.",
     "photoAlt": "Portrait photo placeholder",
     "quickLinksHeading": "Explore the site",
@@ -67,9 +67,9 @@
     "currentHeading": "Current studies",
     "university": "KBTU (Kazakh-British Technical University)",
     "majorLabel": "Major",
-    "major": "[MAJOR]",
+    "major": "Computer Systems and Software",
     "yearLabel": "Year",
-    "year": "Year 2",
+    "year": "Year 3",
     "previousHeading": "Previous education",
     "school": "Nazarbayev Intellectual School, Almaty",
     "profileLabel": "Profile",
@@ -101,7 +101,7 @@
     "hobbies": ["Reading manga", "Watching films and TV series"],
     "extracurricularHeading": "Extracurricular activities",
     "extracurricular": [
-      "Member of the school girls' [SPORT] team at Nazarbayev Intellectual School",
+      "Member of the school girls' Basketball team at Nazarbayev Intellectual School",
       "Volunteering during my school years"
     ],
     "achievementsHeading": "Achievements",
@@ -136,11 +136,11 @@
     "intro": "Professional ways to reach me.",
     "linksHeading": "Professional links",
     "github": "GitHub",
-    "githubValue": "[GitHub profile link]",
+    "githubValue": "https://github.com/zhiba22",
     "linkedin": "LinkedIn",
     "linkedinValue": "[LinkedIn profile link]",
     "email": "Email",
-    "emailValue": "[email address]",
+    "emailValue": "zh_serikzhan@kbtu.kz",
     "privacyHeading": "Privacy",
     "privacy": "This website does not collect personal data, does not use tracking and does not store any information about visitors. The contact details published here are professional ones, shared intentionally."
   },
