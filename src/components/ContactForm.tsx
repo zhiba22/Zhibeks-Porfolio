@@ -14,14 +14,13 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MESSAGE_MIN = 10;
 const MESSAGE_MAX = 1000;
 // eslint-disable-next-line no-control-regex -- intentional: strip control characters from user input
-const CONTROL_CHARS = /[\u0000-\u001f\u007f]/;
+const CONTROL_CHARS = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
 
 function sanitize(value: string): string {
   return value
     .split('')
     .filter((ch) => !CONTROL_CHARS.test(ch))
-    .join('')
-    .trim();
+    .join('');
 }
 
 export function ContactForm() {
@@ -55,12 +54,17 @@ export function ContactForm() {
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault();
     if (honeypot) return; // bot filled the hidden field — silently drop
-    const nextErrors = validate(form);
+    const clean: FormState = {
+      name: form.name.trim(),
+      email: form.email.trim(),
+      message: form.message.trim(),
+    };
+    const nextErrors = validate(clean);
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
-    const subject = `${form.name} — ${t.meta.siteTitle}`;
-    const body = `${form.message}\n\n${form.name}\n${form.email}`;
+    const subject = `${clean.name} — ${t.meta.siteTitle}`;
+    const body = `${clean.message}\n\n${clean.name}\n${clean.email}`;
     window.location.href = `mailto:${t.contact.emailValue}?subject=${encodeURIComponent(
       subject,
     )}&body=${encodeURIComponent(body)}`;
