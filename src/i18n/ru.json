@@ -109,6 +109,7 @@
     ]
   },
   "activities": {
+    "types": { "manga": "Манга", "film": "Фильм", "series": "Сериал" },
     "title": "Активности",
     "intro": "Чем я занимаюсь помимо учёбы.",
     "achievementsHeading": "Достижения",
