@@ -3,7 +3,6 @@ import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, Page, SectionHeading } from '@/components/Page';
 import { shelfItems, shelfOneLiners } from '@/data/shelf';
 
-
 export function ActivitiesPage() {
   const { t, language } = useLanguage();
   useDocumentMeta('activities');
