@@ -109,6 +109,7 @@
     ]
   },
   "activities": {
+    "types": { "manga": "Манга", "film": "Фильм", "series": "Сериал" },
     "title": "Сабақтан тыс",
     "intro": "Оқудан басқа немен айналысамын.",
     "achievementsHeading": "Жетістіктер",
