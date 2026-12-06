@@ -78,6 +78,10 @@ function Layout() {
     <div className="flex min-h-screen flex-col bg-neutral-50">
       <a
         href="#main"
+        onClick={(e) => {
+          e.preventDefault();
+          document.getElementById('main')?.focus();
+        }}
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-accent-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
       >
         {t.a11y.skipToContent}
@@ -85,7 +89,7 @@ function Layout() {
       <ScrollToTop />
       <PageMeta pageKey={pageKey} />
       <Header />
-      <main id="main" className="flex flex-1 flex-col">
+      <main id="main" tabIndex={-1} className="flex flex-1 flex-col focus:outline-none">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/education" element={<EducationPage />} />
