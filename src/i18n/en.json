@@ -109,6 +109,7 @@
     ]
   },
   "activities": {
+    "types": { "manga": "Manga", "film": "Film", "series": "Series" },
     "title": "Activities",
     "intro": "What I do outside of my studies.",
     "achievementsHeading": "Achievements",
