@@ -25,7 +25,6 @@ export function LanguageSwitcher() {
             onClick={() => setLanguage(code)}
             aria-pressed={active}
             aria-label={t.nav[ariaKey]}
-            tabIndex={active ? 0 : -1}
             className={`inline-flex items-center gap-1 rounded px-2 py-1 text-xs font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-600 ${
               active
                 ? 'bg-accent-600 text-white'
