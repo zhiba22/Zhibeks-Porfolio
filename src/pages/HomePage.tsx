@@ -8,7 +8,7 @@ export function HomePage() {
 
   return (
     <div className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
-      <section className="grid items-center gap-8 sm:grid-cols-[1fr_auto]">
+      <section>
         <div>
           <h1 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
             {t.home.name}
