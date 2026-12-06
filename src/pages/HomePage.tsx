@@ -1,24 +1,13 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
-import { Card, SectionHeading } from '@/components/Page';
-
-const quickLinks = [
-  { to: '/education', key: 'education' },
-  { to: '/learning', key: 'learning' },
-  { to: '/activities', key: 'activities' },
-  { to: '/projects', key: 'projects' },
-  { to: '/plans', key: 'plans' },
-  { to: '/contact', key: 'contact' },
-] as const;
 
 export function HomePage() {
   const { t } = useLanguage();
   useDocumentMeta('home');
 
   return (
-    <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
+    <div className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
       <section className="grid items-center gap-8 sm:grid-cols-[1fr_auto]">
         <div>
           <h1 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
@@ -49,6 +38,6 @@ export function HomePage() {
           {t.home.photoAlt}
         </div>
       </section>
-    </main>
+    </div>
   );
 }

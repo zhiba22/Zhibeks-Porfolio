@@ -12,7 +12,7 @@ export function Page({ pageKey, intro, children }: PageProps) {
   const meta = t.meta.pages[pageKey];
 
   return (
-    <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
+    <div className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
       <section>
         <h1 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
           {meta.title}
@@ -20,7 +20,7 @@ export function Page({ pageKey, intro, children }: PageProps) {
         {intro && <p className="mt-3 max-w-2xl text-base text-neutral-600">{intro}</p>}
       </section>
       {children}
-    </main>
+    </div>
   );
 }
 

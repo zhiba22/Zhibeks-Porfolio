@@ -39,7 +39,7 @@ function main(): void {
     }
 
     const invalid = entries
-      .filter(([k, v]) => typeof v !== 'string' || (v as string).trim() === '')
+      .filter(([, v]) => typeof v !== 'string' || (v as string).trim() === '')
       .map(([k]) => k);
     if (invalid.length > 0) {
       failed = true;

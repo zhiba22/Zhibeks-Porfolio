@@ -13,9 +13,15 @@ type FieldErrors = Partial<Record<keyof FormState, string>>;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MESSAGE_MIN = 10;
 const MESSAGE_MAX = 1000;
+// eslint-disable-next-line no-control-regex -- intentional: strip control characters from user input
+const CONTROL_CHARS = /[\u0000-\u001f\u007f]/;
 
 function sanitize(value: string): string {
-  return value.replace(/[\u0000-\u001f\u007f]/g, '').trim();
+  return value
+    .split('')
+    .filter((ch) => !CONTROL_CHARS.test(ch))
+    .join('')
+    .trim();
 }
 
 export function ContactForm() {
@@ -39,7 +45,7 @@ export function ContactForm() {
   };
 
   const update = (field: keyof FormState) => (value: string) => {
-    const state = { ...form, [field]: value };
+    const state = { ...form, [field]: sanitize(value) };
     setForm(state);
     if (errors[field as keyof FieldErrors]) {
       setErrors((prev) => ({ ...prev, [field]: validate(state)[field] }));

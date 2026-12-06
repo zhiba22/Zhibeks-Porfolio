@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { LanguageProvider, useLanguage, type Dict } from '@/i18n/LanguageContext';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
+import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { HomePage } from '@/pages/HomePage';
@@ -26,8 +27,31 @@ function PageMeta({ pageKey }: { pageKey: keyof Dict['meta']['pages'] }) {
   return null;
 }
 
+function ErrorFallback() {
+  const { t } = useLanguage();
+  return (
+    <main
+      id="main"
+      className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 py-20 text-center"
+    >
+      <h1 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+        {t.errors.title}
+      </h1>
+      <p className="mt-4 max-w-md text-neutral-600">{t.errors.message}</p>
+      <button
+        type="button"
+        onClick={() => window.location.reload()}
+        className="mt-8 rounded-md bg-accent-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-accent-700"
+      >
+        {t.errors.reload}
+      </button>
+    </main>
+  );
+}
+
 function Layout() {
   const { pathname } = useLocation();
+  const { t } = useLanguage();
 
   const pageKey = (() => {
     switch (pathname) {
@@ -52,10 +76,16 @@ function Layout() {
 
   return (
     <div className="flex min-h-screen flex-col bg-neutral-50">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-accent-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
+      >
+        {t.a11y.skipToContent}
+      </a>
       <ScrollToTop />
       <PageMeta pageKey={pageKey} />
       <Header />
-      <div className="flex flex-1 flex-col">
+      <main id="main" className="flex flex-1 flex-col">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/education" element={<EducationPage />} />
@@ -66,7 +96,7 @@ function Layout() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
-      </div>
+      </main>
       <Footer />
     </div>
   );
@@ -76,7 +106,9 @@ export default function App() {
   return (
     <LanguageProvider>
       <HashRouter>
-        <Layout />
+        <ErrorBoundary renderFallback={() => <ErrorFallback />}>
+          <Layout />
+        </ErrorBoundary>
       </HashRouter>
     </LanguageProvider>
   );

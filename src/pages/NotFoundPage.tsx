@@ -7,7 +7,7 @@ export function NotFoundPage() {
   useDocumentMeta('notFound');
 
   return (
-    <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 py-20 text-center">
+    <div className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 py-20 text-center">
       <h1 className="text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl">
         {t.notFound.title}
       </h1>
@@ -18,6 +18,6 @@ export function NotFoundPage() {
       >
         {t.notFound.backHome}
       </Link>
-    </main>
+    </div>
   );
 }

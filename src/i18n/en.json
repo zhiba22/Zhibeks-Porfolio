@@ -191,5 +191,13 @@
     "title": "Page not found",
     "message": "The page you are looking for does not exist or has been moved.",
     "backHome": "Back to home"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "message": "An unexpected error occurred while showing this page. Please reload and try again.",
+    "reload": "Reload page"
   }
 }
