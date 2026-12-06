@@ -3,11 +3,6 @@ import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { Card, Page, SectionHeading } from '@/components/Page';
 import { shelfItems, shelfOneLiners } from '@/data/shelf';
 
-const typeLabels: Record<string, 'manga' | 'film' | 'series'> = {
-  manga: 'manga',
-  film: 'film',
-  series: 'series',
-};
 
 export function ActivitiesPage() {
   const { t, language } = useLanguage();
@@ -52,7 +47,7 @@ export function ActivitiesPage() {
           {shelfItems.map((item) => (
             <Card key={item.titles.en}>
               <span className="inline-block rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-medium text-accent-700">
-                {typeLabels[item.type]}
+                {t.activities.types[item.type]}
               </span>
               <h3 className="mt-2 font-semibold text-neutral-900">
                 {item.titles[language]}
