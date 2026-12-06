@@ -30,13 +30,6 @@ export function HomePage() {
             </Link>
           </div>
         </div>
-        <div
-          className="flex h-40 w-40 items-center justify-center rounded-full border-2 border-dashed border-neutral-300 bg-neutral-50 text-center text-sm text-neutral-400 sm:h-44 sm:w-44"
-          role="img"
-          aria-label={t.home.photoAlt}
-        >
-          {t.home.photoAlt}
-        </div>
       </section>
     </div>
   );
